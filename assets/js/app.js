@@ -1,10 +1,13 @@
 let backToTopBtn = document.getElementById("back-to-top-btn");
 
+
 window.onscroll = function () {
     scrollFunction();
 };
 
+
 backToTopBtn.addEventListener("click", backToTopFunction);
+
 
 function scrollFunction() {
     if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
@@ -14,12 +17,14 @@ function scrollFunction() {
     }
 }
 
+
 function backToTopFunction() {
     window.scrollTo({
         top: 0,
         behavior: "smooth"
     });
 }
+
 
 const reload = document.querySelector('#reload');
 
@@ -36,9 +41,6 @@ function setupLink(id, url) {
         });
     }
 }
-
-
-setupLink("download-btn", "https://drive.google.com/file/d/1TsJT_7IiYDbyf3IV78XT-KQUvxMK9ro0/view?usp=sharing");
 
 
 setupLink("tide-code-btn", "https://github.com/VansiluKodikara/Tide-Pomodoro-Timer");
@@ -59,3 +61,4 @@ setupLink("portfolio-btn", "https://vansilukodikara.vercel.app/");
 setupLink("email-btn", "mailto:kodikaravansilu@gmail.com");
 setupLink("linkedin-btn", "https://www.linkedin.com/in/vansilu-kodikara-a3124b372/");
 setupLink("github-btn", "https://github.com/VansiluKodikara");
+
