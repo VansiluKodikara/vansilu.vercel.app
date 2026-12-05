@@ -62,14 +62,3 @@ setupLink("email-btn", "mailto:kodikaravansilu@gmail.com");
 setupLink("linkedin-btn", "https://www.linkedin.com/in/vansilu-kodikara-a3124b372/");
 setupLink("github-btn", "https://github.com/VansiluKodikara");
 
-
-
-
-// const cvUrl = '/Vansilu Kodikara CV.pdf';
-
-// fetch(cvUrl, {method: 'HEAD'})
-//     .then(response => {
-//         if(){
-            
-//         }
-//     });
